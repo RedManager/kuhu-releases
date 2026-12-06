@@ -1,0 +1,18 @@
+{
+  "build": 107,
+  "notes": {
+    "ru": [
+      "Карта: издалека остановки — маленькие кружки, транспорт хорошо виден; ближе — таблички"
+    ],
+    "en": [
+      "Map: from afar stops are small dots so vehicles stay visible; closer up — signposts"
+    ],
+    "et": [
+      "Kaart: kaugelt on peatused väikesed täpid ja sõidukid on hästi näha; lähemalt — sildid"
+    ]
+  },
+  "apk": "Kuhu.apk",
+  "bundle": "bundle-107.zip",
+  "checksum": "6aa3d2cd0fa98110d05c6681650ba50bb665be95d6938bbe24cf5ee2145e9caa",
+  "shell": 98
+}
