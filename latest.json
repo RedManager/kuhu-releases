@@ -1,18 +1,18 @@
 {
-  "build": 107,
+  "build": 109,
   "notes": {
     "ru": [
-      "Карта: издалека остановки — маленькие кружки, транспорт хорошо виден; ближе — таблички"
+      "«Я на остановке» — теперь переключатель над карточкой: синий, когда включён (сам по GPS или вручную), считаю без сборов и запаса"
     ],
     "en": [
-      "Map: from afar stops are small dots so vehicles stay visible; closer up — signposts"
+      "\"I'm at the stop\" is now a switch above the card: blue when on (by GPS or by hand), counting without prep and buffer"
     ],
     "et": [
-      "Kaart: kaugelt on peatused väikesed täpid ja sõidukid on hästi näha; lähemalt — sildid"
+      "„Olen peatuses“ on nüüd lüliti kaardi kohal: sinine, kui sees (GPS-iga või käsitsi), arvestan ilma ettevalmistuse ja varuta"
     ]
   },
   "apk": "Kuhu.apk",
-  "bundle": "bundle-107.zip",
-  "checksum": "6aa3d2cd0fa98110d05c6681650ba50bb665be95d6938bbe24cf5ee2145e9caa",
+  "bundle": "bundle-109.zip",
+  "checksum": "6c562621df09646850fe72271dd536c5997877f3b7834f29eb919022683e485b",
   "shell": 98
 }
