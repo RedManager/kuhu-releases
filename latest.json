@@ -1,18 +1,18 @@
 {
-  "build": 110,
+  "build": 111,
   "notes": {
     "ru": [
-      "«Я на остановке» — переключатель теперь и на главном экране, и на странице места: синий, когда включён (сам по GPS или вручную), считаю без сборов и запаса"
+      "Тексты подходят для любого транспорта: «Подъезжает», «подъедет через» вместо «автобус» — и для трамвая, и для троллейбуса"
     ],
     "en": [
-      "\"I'm at the stop\" switch is now on the home screen and on the place page: blue when on (by GPS or by hand), counting without prep and buffer"
+      "Texts now fit any vehicle: \"Arriving\", \"arrives in\" instead of \"bus\" — for trams and trolleybuses too"
     ],
     "et": [
-      "„Olen peatuses“ lüliti on nüüd nii avalehel kui ka koha lehel: sinine, kui sees (GPS-iga või käsitsi), arvestan ilma ettevalmistuse ja varuta"
+      "Tekstid sobivad igale sõidukile: „Saabub“, „saabub“ sõna „buss“ asemel — ka trammile ja trollile"
     ]
   },
   "apk": "Kuhu.apk",
-  "bundle": "bundle-110.zip",
-  "checksum": "35a8e8a7b41f225d18d102c00a47be673175ad0ccab1d4b0824233b10573c079",
+  "bundle": "bundle-111.zip",
+  "checksum": "23c7240ac17344fae1b31046079be0ec954728a034374595158101204edad46a",
   "shell": 98
 }
