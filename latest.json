@@ -1,18 +1,18 @@
 {
-  "build": 109,
+  "build": 110,
   "notes": {
     "ru": [
-      "«Я на остановке» — теперь переключатель над карточкой: синий, когда включён (сам по GPS или вручную), считаю без сборов и запаса"
+      "«Я на остановке» — переключатель теперь и на главном экране, и на странице места: синий, когда включён (сам по GPS или вручную), считаю без сборов и запаса"
     ],
     "en": [
-      "\"I'm at the stop\" is now a switch above the card: blue when on (by GPS or by hand), counting without prep and buffer"
+      "\"I'm at the stop\" switch is now on the home screen and on the place page: blue when on (by GPS or by hand), counting without prep and buffer"
     ],
     "et": [
-      "„Olen peatuses“ on nüüd lüliti kaardi kohal: sinine, kui sees (GPS-iga või käsitsi), arvestan ilma ettevalmistuse ja varuta"
+      "„Olen peatuses“ lüliti on nüüd nii avalehel kui ka koha lehel: sinine, kui sees (GPS-iga või käsitsi), arvestan ilma ettevalmistuse ja varuta"
     ]
   },
   "apk": "Kuhu.apk",
-  "bundle": "bundle-109.zip",
-  "checksum": "6c562621df09646850fe72271dd536c5997877f3b7834f29eb919022683e485b",
+  "bundle": "bundle-110.zip",
+  "checksum": "35a8e8a7b41f225d18d102c00a47be673175ad0ccab1d4b0824233b10573c079",
   "shell": 98
 }
