@@ -1,18 +1,18 @@
 {
-  "build": 111,
+  "build": 112,
   "notes": {
     "ru": [
-      "Тексты подходят для любого транспорта: «Подъезжает», «подъедет через» вместо «автобус» — и для трамвая, и для троллейбуса"
+      "«Я уже на остановке» появляется только рядом с остановкой — дома и у своих мест не мешает"
     ],
     "en": [
-      "Texts now fit any vehicle: \"Arriving\", \"arrives in\" instead of \"bus\" — for trams and trolleybuses too"
+      "\"I'm already at the stop\" now appears only near a stop — not at home or your saved places"
     ],
     "et": [
-      "Tekstid sobivad igale sõidukile: „Saabub“, „saabub“ sõna „buss“ asemel — ka trammile ja trollile"
+      "„Olen juba peatuses“ ilmub ainult peatuse lähedal — mitte kodus ega salvestatud kohtades"
     ]
   },
   "apk": "Kuhu.apk",
-  "bundle": "bundle-111.zip",
-  "checksum": "23c7240ac17344fae1b31046079be0ec954728a034374595158101204edad46a",
+  "bundle": "bundle-112.zip",
+  "checksum": "302d0d3f3a0b5bc8397374dd4ae89e2eea9c33ea7cde4dfd3b79de2855829a3f",
   "shell": 98
 }
