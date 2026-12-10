@@ -1,18 +1,21 @@
 {
-  "build": 113,
+  "build": 114,
   "notes": {
     "ru": [
-      "«Я уже на остановке» появляется у любой остановки, даже если лучший вариант уходит с соседней"
+      "Переключатель «Я уже на остановке» показывает название остановки — и до включения, и после",
+      "Новый блок «С этой остановки»: ближайшие отправления отсюда к вашему месту, даже если их нет среди вариантов маршрута"
     ],
     "en": [
-      "\"I'm already at the stop\" now appears at any stop, even if the best option leaves from a nearby one"
+      "The “I'm already at the stop” switch shows the stop name — before and after you turn it on",
+      "New “From this stop” block: upcoming departures from here to your place, even if they aren't among the route options"
     ],
     "et": [
-      "„Olen juba peatuses“ ilmub igas peatuses, isegi kui parim variant väljub naaberpeatusest"
+      "Lüliti „Olen juba peatuses“ näitab peatuse nime — nii enne kui ka pärast sisselülitamist",
+      "Uus plokk „Sellest peatusest“: lähimad väljumised siit sinu kohta, isegi kui neid marsruudivalikute hulgas pole"
     ]
   },
   "apk": "Kuhu.apk",
-  "bundle": "bundle-113.zip",
-  "checksum": "eead70cacd7d565580efe319594e996137312ea5875b2b2af1c18df357abf1c4",
+  "bundle": "bundle-114.zip",
+  "checksum": "c395ebb1c3eb9b15027fc4d320e4ef5f38d5f68570c813777624964231f784a6",
   "shell": 98
 }
