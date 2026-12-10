@@ -1,18 +1,18 @@
 {
-  "build": 112,
+  "build": 113,
   "notes": {
     "ru": [
-      "«Я уже на остановке» появляется только рядом с остановкой — дома и у своих мест не мешает"
+      "«Я уже на остановке» появляется у любой остановки, даже если лучший вариант уходит с соседней"
     ],
     "en": [
-      "\"I'm already at the stop\" now appears only near a stop — not at home or your saved places"
+      "\"I'm already at the stop\" now appears at any stop, even if the best option leaves from a nearby one"
     ],
     "et": [
-      "„Olen juba peatuses“ ilmub ainult peatuse lähedal — mitte kodus ega salvestatud kohtades"
+      "„Olen juba peatuses“ ilmub igas peatuses, isegi kui parim variant väljub naaberpeatusest"
     ]
   },
   "apk": "Kuhu.apk",
-  "bundle": "bundle-112.zip",
-  "checksum": "302d0d3f3a0b5bc8397374dd4ae89e2eea9c33ea7cde4dfd3b79de2855829a3f",
+  "bundle": "bundle-113.zip",
+  "checksum": "eead70cacd7d565580efe319594e996137312ea5875b2b2af1c18df357abf1c4",
   "shell": 98
 }
