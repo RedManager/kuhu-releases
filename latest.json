@@ -1,21 +1,21 @@
 {
-  "build": 114,
+  "build": 115,
   "notes": {
     "ru": [
-      "Переключатель «Я уже на остановке» показывает название остановки — и до включения, и после",
-      "Новый блок «С этой остановки»: ближайшие отправления отсюда к вашему месту, даже если их нет среди вариантов маршрута"
+      "Карточка поддержки стала мягче: теперь она внизу списка мест, а «Позже» откладывает её всё дальше",
+      "На экране «Поддержать Kuhu» — короткий тёплый текст про то, что Kuhu — работа одного человека"
     ],
     "en": [
-      "The “I'm already at the stop” switch shows the stop name — before and after you turn it on",
-      "New “From this stop” block: upcoming departures from here to your place, even if they aren't among the route options"
+      "The support card is gentler: it now sits at the bottom of your places, and “Later” pushes it further away each time",
+      "The “Support Kuhu” screen has a short, warm note that Kuhu is the work of one person"
     ],
     "et": [
-      "Lüliti „Olen juba peatuses“ näitab peatuse nime — nii enne kui ka pärast sisselülitamist",
-      "Uus plokk „Sellest peatusest“: lähimad väljumised siit sinu kohta, isegi kui neid marsruudivalikute hulgas pole"
+      "Toetuskaart on leebem: nüüd on see kohtade nimekirja lõpus ja „Hiljem“ lükkab selle iga kord kaugemale",
+      "Ekraanil „Toeta Kuhut“ on lühike soe tekst, et Kuhu on ühe inimese töö"
     ]
   },
   "apk": "Kuhu.apk",
-  "bundle": "bundle-114.zip",
-  "checksum": "c395ebb1c3eb9b15027fc4d320e4ef5f38d5f68570c813777624964231f784a6",
+  "bundle": "bundle-115.zip",
+  "checksum": "fa65979508c0cc51954afb92094170e42c795a98db0d446483134b72b3a4215a",
   "shell": 98
 }
